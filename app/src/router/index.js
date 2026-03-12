@@ -1,6 +1,6 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import CookieClicker from '@/views/CookieClicker.vue'
-import UserCreate from '@/views/UserCreate.vue'
+import pokemoncard from '@/views/pokemoncard.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -11,9 +11,9 @@ const router = createRouter({
       component: CookieClicker,
     },
     {
-      path: '/user-create',
-      name: 'user-create',
-      component: UserCreate,
+      path: '/pkmn/:id',
+      name: 'pokemon-detail',
+      component: PokemonCard,
     },
   ],
 })
